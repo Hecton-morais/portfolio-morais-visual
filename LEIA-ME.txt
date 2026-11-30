@@ -1,0 +1,8 @@
+Como usar
+1. Descompacte e abra index.html no navegador (ou suba a pasta inteira na hospedagem).
+2. Suas fotos e vídeos entram nas pastas abaixo, com exatamente estes nomes (ou edite o caminho no index.html):
+   assets/img/sobre.jpg            foto da seção Sobre mim
+   assets/trabalhos/projeto-01.jpg ... projeto-05.jpg
+   assets/bastidores/bts-01.jpg ... bts-05.jpg
+   assets/video/                   vídeos (veja o comentário na seção Trabalhos)
+3. A foto da abertura já está em assets/img/hero.jpg. Textos e links ficam no index.html; cores em :root no style.css.
